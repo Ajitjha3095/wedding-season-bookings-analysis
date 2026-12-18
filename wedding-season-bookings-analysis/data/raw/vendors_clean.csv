@@ -1,0 +1,169 @@
+vendor_id,service_type,city,joined_year,is_verified
+V001,Venue,Delhi,2020,No
+V036,Makeup,Mumbai,2021,Yes
+V117,Decoration,Lucknow,2023,Yes
+V049,Decoration,Jaipur,2021,Yes
+V027,Catering,Mumbai,2020,Yes
+V082,Catering,Bengaluru,2023,Yes
+V141,Venue,Goa,2020,Yes
+V150,Makeup,Goa,2020,Yes
+V016,Music & DJ,Delhi,2021,Yes
+V110,Music & DJ,Hyderabad,2020,Yes
+V104,Decoration,Hyderabad,2019,No
+V040,Mehendi,Mumbai,2019,Yes
+V168,Mehendi,Chandigarh,2022,Yes
+V152,Music & DJ,Goa,2021,Yes
+V092,Makeup,Bengaluru,2016,No
+V002,Venue,Delhi,2021,Yes
+V145,Decoration,Goa,2024,No
+V011,Photography,Delhi,2012,No
+V136,Makeup,Kolkata,2014,Yes
+V060,Music & DJ,Jaipur,2019,Yes
+V094,Music & DJ,Bengaluru,2016,No
+V041,Mehendi,Mumbai,2013,Yes
+V053,Photography,Jaipur,2022,Yes
+V079,Venue,Bengaluru,,Yes
+V050,Decoration,Jaipur,2021,Yes
+V085,Decoration,Bengaluru,2023,No
+V029,Decoration,Mumbai,2023,Yes
+V119,Photography,Lucknow,2020,Yes
+V093,Music & DJ,Bengaluru,2012,Yes
+V022,Venue,Mumbai,2016,No
+V096,Mehendi,Bengaluru,2017,Yes
+V114,Venue,Lucknow,2014,No
+V132,Decoration,Kolkata,2024,Yes
+V007,Decoration,Delhi,2018,Yes
+V038,Music & DJ,Mumbai,2012,Yes
+V105,Photography,Hyderabad,2024,Yes
+V157,Catering,Chandigarh,2017,Yes
+V006,Catering,Delhi,2022,Yes
+V034,Makeup,Mumbai,2012,Yes
+V163,Makeup,Chandigarh,2023,Yes
+V099,Venue,Hyderabad,2023,No
+V088,Photography,Bengaluru,2018,Yes
+V143,Catering,Goa,2016,Yes
+V097,Mehendi,Bengaluru,2022,No
+V033,Photography,Mumbai,2014,Yes
+V074,Music & DJ,Udaipur,2012,Yes
+V080,Venue,Bengaluru,2016,No
+V039,Music & DJ,Mumbai,2023,Yes
+V139,Mehendi,Kolkata,2018,Yes
+V160,Decoration,Chandigarh,2024,Yes
+V070,Photography,Udaipur,2023,No
+V124,Music & DJ,Lucknow,2019,No
+V026,Catering,Mumbai,2020,Yes
+V118,Decoration,Lucknow,2020,Yes
+V129,Catering,Kolkata,2017,No
+V037,Music & DJ,Mumbai,2022,Yes
+V010,Photography,Delhi,2019,Yes
+V051,Decoration,Jaipur,2019,Yes
+V054,Photography,Jaipur,2024,Yes
+V032,Photography,Mumbai,2019,Yes
+V072,Makeup,Udaipur,2017,Yes
+V115,Catering,Lucknow,2021,Yes
+V068,Decoration,Udaipur,2013,No
+V125,Mehendi,Lucknow,2017,Yes
+V135,Makeup,Kolkata,2016,No
+V076,Mehendi,Udaipur,2017,Yes
+V067,Catering,Udaipur,2021,Yes
+V090,Makeup,Bengaluru,2024,Yes
+V127,Venue,Kolkata,2024,Yes
+V089,Photography,Bengaluru,2018,Yes
+V044,Venue,Jaipur,2024,Yes
+V121,Makeup,Lucknow,2021,Yes
+V122,Makeup,Lucknow,2017,Yes
+V063,Mehendi,Jaipur,2013,No
+V111,Mehendi,Hyderabad,2017,Yes
+V021,Mehendi,Delhi,2024,No
+V138,Music & DJ,Kolkata,2016,Yes
+V106,Photography,Hyderabad,2016,Yes
+V048,Catering,Jaipur,2017,No
+V073,Makeup,Udaipur,2012,Yes
+V165,Music & DJ,Chandigarh,2019,Yes
+V149,Makeup,Goa,2021,Yes
+V151,Music & DJ,Goa,2017,No
+V130,Catering,Kolkata,2017,Yes
+V148,Photography,Goa,2012,Yes
+V015,Makeup,Delhi,2021,No
+V086,Decoration,Bengaluru,2013,Yes
+V009,Decoration,Delhi,2013,Yes
+V042,Mehendi,Mumbai,2024,No
+V116,Catering,Lucknow,2024,Yes
+V035,Makeup,Mumbai,2021,No
+V137,Music & DJ,Kolkata,2017,No
+V142,Venue,Goa,2012,No
+V109,Music & DJ,Hyderabad,2018,Yes
+V159,Decoration,Chandigarh,2022,Yes
+V098,Mehendi,Bengaluru,2012,No
+V003,Venue,Delhi,2020,No
+V101,Catering,Hyderabad,2015,Yes
+V161,Photography,Chandigarh,,Yes
+V133,Photography,Kolkata,2019,Yes
+V158,Catering,Chandigarh,2019,No
+V031,Photography,Mumbai,2023,Yes
+V014,Makeup,Delhi,2018,No
+V102,Catering,Hyderabad,2020,No
+V146,Decoration,Goa,2012,Yes
+V144,Catering,Goa,2017,Yes
+V062,Mehendi,Jaipur,2013,No
+V020,Mehendi,Delhi,2020,Yes
+V055,Makeup,Jaipur,2014,Yes
+V056,Makeup,Jaipur,2014,Yes
+V066,Catering,Udaipur,2013,Yes
+V028,Decoration,Mumbai,2017,Yes
+V123,Music & DJ,Lucknow,2016,Yes
+V167,Mehendi,Chandigarh,2024,Yes
+V045,Venue,Jaipur,2018,No
+V162,Photography,Chandigarh,2015,Yes
+V023,Venue,Mumbai,2014,Yes
+V004,Catering,Delhi,2015,Yes
+V100,Venue,Hyderabad,2024,Yes
+V043,Venue,Jaipur,2020,Yes
+V156,Venue,Chandigarh,2019,Yes
+V153,Mehendi,Goa,2021,Yes
+V107,Makeup,Hyderabad,2023,Yes
+V047,Catering,Jaipur,2020,Yes
+V134,Photography,Kolkata,2016,Yes
+V103,Decoration,Hyderabad,2015,Yes
+V024,Venue,Mumbai,2024,Yes
+V069,Decoration,Udaipur,2014,Yes
+V081,Catering,Bengaluru,2023,Yes
+V059,Music & DJ,Jaipur,2016,Yes
+V075,Music & DJ,Udaipur,,Yes
+V112,Mehendi,Hyderabad,2023,Yes
+V019,Mehendi,Delhi,2022,Yes
+V095,Music & DJ,Bengaluru,2014,Yes
+V113,Venue,Lucknow,2016,Yes
+V046,Catering,Jaipur,,Yes
+V091,Makeup,Bengaluru,,Yes
+V154,Mehendi,Goa,2013,Yes
+V155,Venue,Chandigarh,2014,Yes
+V013,Makeup,Delhi,2013,Yes
+V164,Makeup,Chandigarh,2019,Yes
+V025,Catering,Mumbai,2015,Yes
+V071,Photography,Udaipur,2016,Yes
+V108,Makeup,Hyderabad,2023,Yes
+V065,Venue,Udaipur,2017,No
+V017,Music & DJ,Delhi,2023,Yes
+V131,Decoration,Kolkata,2023,No
+V087,Photography,Bengaluru,2021,Yes
+V084,Decoration,Bengaluru,2020,No
+V052,Photography,Jaipur,2012,Yes
+V061,Mehendi,Jaipur,2019,Yes
+V018,Music & DJ,Delhi,2019,Yes
+V005,Catering,Delhi,2016,No
+V077,Mehendi,Udaipur,2018,Yes
+V166,Music & DJ,Chandigarh,2014,Yes
+V012,Photography,Delhi,2019,Yes
+V030,Decoration,Mumbai,2019,No
+V057,Makeup,Jaipur,2016,Yes
+V120,Photography,Lucknow,2013,Yes
+V008,Decoration,Delhi,2023,Yes
+V147,Photography,Goa,2022,No
+V064,Venue,Udaipur,2020,No
+V128,Venue,Kolkata,2017,Yes
+V078,Venue,Bengaluru,2019,Yes
+V126,Mehendi,Lucknow,2013,Yes
+V140,Mehendi,Kolkata,2017,Yes
+V083,Catering,Bengaluru,2024,Yes
+V058,Music & DJ,Jaipur,2018,Yes
