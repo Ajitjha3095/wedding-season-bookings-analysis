@@ -1,0 +1,177 @@
+vendor_id,vendor_name,service_type,city,joined_year,is_verified
+V001,Grand Gardens,Venue,Delhi,2020,N
+V036,Shringar Makeovers,makeup,Mumbai,2021,1
+V117,Utsav Events,Decoration,Lucknow,2023,TRUE
+V049,MARIGOLD FLORISTS,Decoration,Jaipur,2021,Y
+V027,Spice Route Catering Co.,Catering,MUMBAI,2020,TRUE
+V082,SHUBH FOODS ,Catering,Bangalore,2023,1
+V082,Shubh Foods,Catering,Bangalore,2023,1
+V141,Crystal Lawns,Venue Booking,Goa,2020,TRUE
+V150,Blush Studio,Makeup,Goa,2020,Y
+V016,Taal Entertainment,Music & DJ,Delhi,2021,yes
+V110,Groove Events,Music & DJ,Hyderabad,2020,Yes
+V104,PETALS EVENTS ,Decoration,Hyderabad,2019,N
+V040,Mehendi Art Studio,Henna,Mumbai,2019,1
+V168,Mehndi Studio Designs,Mehendi,Chandigarh,2022,yes
+V152,Taal Events,DJ,Goa,2021,Y
+V092,Mehak Artistry,Makeup,Bangalore,2016,
+V002,Grand Palace,venue,Delhi,2021,Yes
+V145,Jashn Florists,Decoration,Goa,2024,
+V011,Reel Wed Photography,Photography,Delhi,2012,no
+V136,Roop Salon,Makeup,Calcutta,2014,yes
+V060,Shaadi Sounds Band,DJ,Jaipur  ,2019,yes
+V094,TAAL DJS,Music & DJ,Bengaluru,2016,N
+V041,Kesar by Priya,Mehendi,Mumbai,2013,yes
+V053,Pixel Vows Studio,Photography,Jaipur,2022,TRUE
+V079,Grand Gardens,Venue,Bengaluru,,TRUE
+V050,Rangoli Events,Decoration,jaipur,2021,yes
+V085,Mandap Decorators,decoration,Bengaluru,2023,N
+V029,Gulmohar Florists,Decoration,Mumbai,2023,Yes
+V119,Candid Clicks Studio,Photographer,Lucknow,2020,Y
+V093,Dhol Nation Entertainment,Music & DJ,Bengaluru,2012,TRUE
+V022,Rajmahal Palace,Venue,Mumbai,2016,0
+V096,MEHNDI STUDIO BY PRIYA,Mehendi,Bengaluru,2017,1
+V114,Heritage Gardens,Venue,Lucknow,2014,0
+V132,Bloom Florists,Decoration,Kolkata,2024,yes
+V007,Bloom Events,Decoration,new delhi,2018,yes
+V038,Bass Drop Events,Music & DJ,Mumbai,2012,1
+V105,Click Art,Photography,Hyderabad,2024,TRUE
+V157,Dawat Foods,catering,Chandigarh,2017,TRUE
+V006,Spice Route Caterers,Catering,Delhi,2022,Yes
+V034,  Glam Makeovers,Makeup,Mumbai,2012,Y
+V163,Kajal Makeovers,Makeup,chandigarh,2023,Yes
+V099,Golden Palace,Venue,Hyderabad,2023,no
+V088,frame factory studio,Photographer,Bengaluru,2018,Y
+V143,Swaad Caterers,Catering,GOA,2016,TRUE
+V097,Shagun Artists,Mehendi,Bengaluru,2022,0
+V033,Shutter Tales,Photography,Mumbai,2014,Yes
+V074,Sur Sangam DJs,Music & DJ,Udaipur,2012,yes
+V080,Heritage Resort,Venue,bangalore,2016,No
+V039,Nagada DJs,Music & DJ,Mumbai,2023,Y
+V139,Hasta Designs,Mehendi,Kolkata,2018,1
+V160,phoolwari florists,Decoration,Chandigarh,2024,TRUE
+V070,Candid Clicks Photography,Photography,Udaipur,2023,No
+V124,DJ Dhamaka Band,Music & DJ,Lucknow,2019,
+V026,  Spice Route Catering Co.,Catering,Mumbai,2020,TRUE
+V118,Rangoli Decor Studio,Decoration,Lucknow,2020,Y
+V129,Bawarchi Foods,Caterer,Kolkata,2017,N
+V037,groove band,Music/DJ,Mumbai,2022,yes
+V010,Frame Factory Photography,Photography,Delhi,2019,yes
+V051,Petals Decor Studio,Decoration,Jaipur  ,2019,yes
+V054,Candid Clicks,Photography,Jaipur  ,2024,1
+V032,Lens Story Photography,photography,Mumbai,2019,1
+V072,Blush Salon,Makeup,Udaipur,2017,TRUE
+V115,Rasoi Caterers,Catering,LKO,2021,yes
+V068,Sajawat Events,decoration,Udaipur,2013,No
+V125,Rang-e-Mehendi Studio,Mehendi,lucknow,2017,Y
+V135,Blush Salon,Make-up,kolkata,2016,
+V076,mehndi studio by priya,Mehendi,Udaipur,2017,Yes
+V067,Zaika Kitchens,Catering,Udaipur,2021,TRUE
+V090,Kajal Studio,Makeup,Bengaluru,2024,Y
+V127,Grand Resort,Venue,Kolkata,2024,TRUE
+V089,Click Art,Photography,Bengaluru,2018,1
+V044,Shahi Lawns,Venue,JAIPUR ,2024,yes
+V121,Shringar Studio,Makeup,Lucknow,2021,TRUE
+V122,DULHAN MAKEOVERS ,Bridal Makeup,Lucknow,2017,TRUE
+V063,Lali Artists,Mehendi,Jaipur,2013,no
+V111,Mehendi Art Designs,Mehendi,Hyderabad,2017,Yes
+V021,Henna Tales Designs,Mehndi,DELHI,2024,
+V138,GROOVE ENTERTAINMENT ,Music & DJ,Kolkata,2016,Y
+V106,Pixel Vows Studio,Photo & Video,Hyderabad,2016,Yes
+V122,Dulhan Makeovers,Bridal Makeup,Lucknow,2017,TRUE
+V048,Zaika Catering Co.,Catering,Jaipur,2017,0
+V138,Groove Entertainment,Music & DJ,Kolkata,2016,Y
+V073,Glow Makeovers,Makeup,Udaipur,2012,yes
+V165,GROOVE BAND,music & dj,Chandigarh,2019,Yes
+V149,Roop Salon,Makeup,Goa,2021,Yes
+V151,DJ Dhamaka Events,Music & DJ,Goa,2017,0
+V130,Spice Route Catering Co.,catering,Kolkata,2017,yes
+V148,Frame Factory Photography,Photography,GOA,2012,Y
+V015,Glow Artistry,Makeup,Delhi,2021,no
+V086,Rangoli Decorators,Decoration,Bengaluru,2013,yes
+V009,Gulmohar Decor Studio,Decorations,Delhi,2013,Y
+V042,Mehendi Art Studio,Henna,Mumbai,2024,0
+V116,Saffron Foods,Catering,Lucknow,2024,TRUE
+V104,Petals Events,Decoration,Hyderabad,2019,N
+V035,Mehak Makeovers,Makeup,Mumbai,2021,N
+V137,Sur Sangam Events,Music & DJ,Kolkata,2017,0
+V142,Imperial Gardens,Venue,North Goa,2012,
+V109,Nagada Entertainment,Music & DJ,Hyderabad,2018,TRUE
+V159,Sajawat Decorators,Decoration,Chandigarh,2022,TRUE
+V098,Lali Designs,Mehendi,bangalore,2012,No
+V003,Rajmahal Lawns,venue,new delhi,2020,no
+V101,Zaika Foods,Catering,Hyderabad,2015,yes
+V161,Moments Films,Photography,Chandigarh,20XX,Y
+V133,Shutter Tales Films,Photography,Kolkata,2019,1
+V158,Spice Route Foods,Catering,Chd,2019,0
+V031,Pixel Vows,Photography,Mumbai,2023,1
+V014,Aura Artistry,makeup,Delhi,2018,
+V102,Spice Route Catering Co.,Catering,Hyderabad,2020,No
+V146,Marigold Decor Studio,Decoration,North Goa,2012,Yes
+V144,Zaika Kitchens,Catering,Goa,2017,yes
+V062,Mehndi Studio by Priya,Mehendi,Jaipur  ,2013,N
+V020,Hasta by Priya,Mehendi,Delhi,2020,1
+V055,Roop Makeovers,Makeup,Jaipur,2014,Yes
+V056,SHRINGAR STUDIO,Makeup,Jaipur,2014,yes
+V066,Dawat Kitchens,Catering,UDAIPUR,2013,TRUE
+V028,Phoolwari Decor Studio,Decoration,Mumbai,2017,TRUE
+V026,  SPICE ROUTE CATERING CO. ,Catering,Mumbai,2020,TRUE
+V123,DJ Dhamaka DJs,Music & DJ,Lucknow,2016,Yes
+V167,Mehndi Studio Studio,Mehendi,chandigarh,2024,Y
+V045,Royal Banquets,Venue,Jaipur,2018,N
+V162,Golden Hour Photography,Photography,Chandigarh,2015,Y
+V023,Royal Banquets,Venue Booking,Mumbai,2014,Y
+V004,Spice Route Catering Co.,Catering,Delhi,2015,Yes
+V100,  Rajmahal Gardens,venue,Hyderabad,2024,1
+V043,Leela Gardens,Venue,Jaipur,2020,Yes
+V156,Golden Palace,Venue,Chandigarh,2019,Y
+V153,Henna Tales Artists,mehendi,Goa,2021,1
+V107,Glow Studio,makeup,Hyderabad,2023,Y
+V047,  Shubh Caterers,Catering,JAIPUR ,2020,Y
+V134,Pixel Vows,Photography,Kolkata,2016,1
+V103,Jashn Decor Studio,Decoration,Hyderabad,2015,TRUE
+V024,Leela Resort,Venue Booking,Mumbai,2024,Y
+V069,Gulmohar Florists,Decoration,Udaipur,2014,1
+V081,Dawat Caterers,Catering,Bengaluru,2023,Yes
+V059,Bass Drop Events,Music & DJ,Jaipur,2016,Y
+V075,Dhol Nation Entertainment,Music & DJ,UDAIPUR,,Yes
+V112,Henna Tales Artists,mehendi,Hyd,2023,Yes
+V019,lali artists,Mehndi,New Delhi,2022,yes
+V095,Baaraat Beats Entertainment,Music & DJ,Bengaluru,2014,Yes
+V113,Lotus Palace,Venue,lucknow,2016,Yes
+V044,SHAHI LAWNS ,Venue,JAIPUR ,2024,yes
+V046,Shubh Foods,catering,Jaipur,,yes
+V091,mehak makeovers,Make-up,Bengaluru,,TRUE
+V154,Mehndi Studio Studio,Mehendi,Goa,2013,Y
+V155,  Rajmahal Banquets,VENUE,Chandigarh,2014,1
+V041,KESAR BY PRIYA ,Mehendi,Mumbai,2013,yes
+V013,Kajal Artistry,Makeup,DELHI,2013,TRUE
+V164,Mehak Salon,Makeup,Chd,2019,TRUE
+V025,Spice Route Foods,Catering,Mumbai,2015,Yes
+V071,Lens Story Photography,photography,Udaipur,2016,1
+V108,Glam Studio,makeup,Hyderabad,2023,TRUE
+V065,Shahi Banquets,Venue,Udaipur,2017,N
+V017,Baaraat Beats Entertainment,Music & DJ,Delhi,2023,Y
+V131,Marigold Events,Decor,Calcutta,2023,No
+V087,Snap Saga Photography,Photography,Bengaluru,2021,TRUE
+V084,Jashn Decorators,Decoration,Bengaluru,2020,0
+V052,Lens Story,Photography,Jaipur,2012,yes
+V061,Mehndi Studio Designs,Mehendi,Jaipur,2019,Yes
+V018,DJ Dhamaka DJs,Music & DJ,Delhi,2019,TRUE
+V005,Annapurna Caterers,Catering,New Delhi,2016,no
+V077,Kesar Artists,Mehendi,Udaipur,2018,Y
+V166,Bass Drop Band,Music/DJ,Chd,2014,yes
+V012,Click Art Photography,Photography,Delhi,2019,Y
+V030,Utsav Decor Studio,Decoration,Mumbai,2019,0
+V087,SNAP SAGA PHOTOGRAPHY ,Photography,Bengaluru,2021,TRUE
+V057,Dulhan Artistry,Make-up,Jaipur,2016,yes
+V120,Candid Clicks Photography,Photography,Lucknow,2013,1
+V008,Bloom Florists,Decoration,new delhi,2023,TRUE
+V147,Shutter Tales Studio,Photography,Goa,2022,0
+V064,Imperial Resort,Venue,Udaipur,2020,0
+V128,Lotus Palace,Venue,kolkata,2017,Y
+V078,Lotus Lawns,Venue,Bengaluru,2019,1
+V126,Hasta by Priya,Mehendi,Lucknow,2013,TRUE
+V140,Shagun Designs,Mehendi,Kolkata,2017,Yes
+V083,Annapurna Foods,Catering,Bangalore,2024,yes
+V058,Shaadi Sounds Entertainment,DJ,Jaipur,2018,Y
