@@ -88,24 +88,24 @@ The Indian wedding industry is **highly seasonal and fragmented**. Venues, cater
 
 | Platform | Access |
 |---|---|
-| Tableau Public | [View Interactive Dashboard](https://public.tableau.com/app/profile/ajit.jha/viz/WeddingSeasonBookingsDashboard/Dashboard1) · [Workbook `.twb`](Dashboard/Wedding%20Season%20Bookings%20Dashboard.twb) |
+| Tableau Public | [View Interactive Dashboard](https://public.tableau.com/app/profile/ajit.jha/viz/WeddingSeasonBookingsDashboard/Dashboard1) · [Workbook `.twb`](2025-26/Dashboard/Wedding%20Season%20Bookings%20Dashboard.twb) |
 | Looker Studio | [View Interactive Dashboard](https://datastudio.google.com/s/l9aVu7GYg74) |
 | Dataset (Kaggle) | [View / Download Dataset](https://www.kaggle.com/datasets/ajitjha01/wedding-season-bookings) |
-| Power BI | [Download `.pbix`](Dashboard/Wedding%20Season%20Bookings%20Dashboard.pbix) (open in Power BI Desktop) |
+| Power BI | [Download `.pbix`](2025-26/Dashboard/Wedding%20Season%20Bookings%20Dashboard.pbix) (open in Power BI Desktop) |
 
 ### Dashboard Previews
 
 **Power BI**
 
-![Power BI](Screenshots/powerbi_dashboard.JPG)
+![Power BI](2025-26/Screenshots/powerbi_dashboard.JPG)
 
 **Tableau**
 
-![Tableau](Screenshots/tableau_dashboard.JPG)
+![Tableau](2025-26/Screenshots/tableau_dashboard.JPG)
 
 **Looker Studio**
 
-![Looker Studio](Screenshots/looker_dashboard.JPG)
+![Looker Studio](2025-26/Screenshots/looker_dashboard.JPG)
 
 ---
 
@@ -114,9 +114,9 @@ The Indian wedding industry is **highly seasonal and fragmented**. Venues, cater
 | Attribute | Detail |
 |---|---|
 | Type | Realistic simulated dataset of Indian wedding bookings, deliberately made messy for cleaning practice |
-| Raw (dirty) | [`data/raw/wedding_bookings_raw.csv`](data/raw/wedding_bookings_raw.csv): 4,106 rows with 25+ issues; [`data/raw/vendors_raw.csv`](data/raw/vendors_raw.csv): 176 vendors |
+| Raw (dirty) | [`2025-26/data/raw/wedding_bookings_raw.csv`](2025-26/data/raw/wedding_bookings_raw.csv): 4,106 rows with 25+ issues; [`2025-26/data/raw/vendors_raw.csv`](2025-26/data/raw/vendors_raw.csv): 176 vendors |
 | Kaggle | [Wedding Season Bookings on Kaggle](https://www.kaggle.com/datasets/ajitjha01/wedding-season-bookings): clean bookings file, CC0 (Public Domain), free to download and practise |
-| Clean | [`data/clean/wedding_bookings_cleaned.csv`](data/clean/wedding_bookings_cleaned.csv): 3,987 rows × 16 columns (used by all dashboards); [`data/clean/vendors_clean.csv`](data/clean/vendors_clean.csv): 168 vendors |
+| Clean | [`2025-26/data/clean/wedding_bookings_cleaned.csv`](2025-26/data/clean/wedding_bookings_cleaned.csv): 3,987 rows × 16 columns (used by all dashboards); [`2025-26/data/clean/vendors_clean.csv`](2025-26/data/clean/vendors_clean.csv): 168 vendors |
 | Period | 1 Nov 2025 – 28 Feb 2026 (Indian wedding season) |
 | Scope | 10 cities · 7 services · 800 weddings · 3 wedding types · 6 booking channels |
 | Grain | One row per booking (one wedding has about 5 bookings) |
@@ -152,7 +152,7 @@ The Indian wedding industry is **highly seasonal and fragmented**. Venues, cater
 | Logic errors | Event date before booking date; advance larger than amount | Swapped the dates; removed the invalid advance |
 | Personal data (PII) | `customer_name`, `phone` | Dropped the columns |
 
-📄 **All 27 issues and their fixes:** [`Docs/Data_Issues_Log.md`](Docs/Data_Issues_Log.md)
+📄 **All 27 issues and their fixes:** [`2025-26/Docs/Data_Issues_Log.md`](2025-26/Docs/Data_Issues_Log.md)
 
 ---
 
@@ -164,10 +164,10 @@ Profile → Clean → Validate → Design → Build → Publish
 
 | Stage | What was done |
 |---|---|
-| **Profile** | Explored the raw CSVs in Jupyter and listed every issue (`Docs/Data_Issues_Log.md`) |
-| **Clean** | Fixed IDs, dates, spellings, amounts and logic errors with vectorised pandas code (`Note_book/`) |
+| **Profile** | Explored the raw CSVs in Jupyter and listed every issue (`2025-26/Docs/Data_Issues_Log.md`) |
+| **Clean** | Fixed IDs, dates, spellings, amounts and logic errors with vectorised pandas code (`2025-26/Note_book/`) |
 | **Validate** | Checked row counts, totals and business rules after each step |
-| **Design** | Planned one dashboard layout (`Docs/dashboard_mockup.html`) and the KPI definitions |
+| **Design** | Planned one dashboard layout and the KPI definitions |
 | **Build** | Built the same dashboard in Power BI (DAX), Tableau and Looker Studio (calculated fields) |
 | **Publish** | Published to Tableau Public and Looker Studio; wrote insights and recommendations |
 
@@ -241,7 +241,7 @@ About **6 hours** in total, from messy raw data to three published dashboards. A
 | **Lead Days** | Days between booking and wedding (average per service) | `AVERAGEX(Bookings, event_date - booking_date)` |
 | **Lost Revenue** | Value of cancelled bookings | `CALCULATE(SUM(booking_amount), booking_status = "Cancelled")` |
 
-📄 **20+ measures** (core KPIs, lost revenue, advance %, revenue per guest, Kharmas weddings, MoM %, ranking, LOD and table calculations) in DAX, Tableau and Looker: [`Docs/Measures_and_Formulas.md`](Docs/Measures_and_Formulas.md)
+📄 **20+ measures** (core KPIs, lost revenue, advance %, revenue per guest, Kharmas weddings, MoM %, ranking, LOD and table calculations) in DAX, Tableau and Looker: [`2025-26/Docs/Measures_and_Formulas.md`](2025-26/Docs/Measures_and_Formulas.md)
 
 > Revenue counts **Completed** bookings only.
 
@@ -338,29 +338,33 @@ About **6 hours** in total, from messy raw data to three published dashboards. A
 
 ```
 wedding-season-bookings-analysis/
-├── Dashboard/
-│   ├── Wedding Season Bookings Dashboard.pbix  # Power BI report
-│   └── Wedding Season Bookings Dashboard.twb   # Tableau workbook
-├── data/
-│   ├── clean/                                  # Cleaned data (used by dashboards)
-│   │   ├── vendors_clean.csv                   # Dataset
-│   │   └── wedding_bookings_cleaned.csv        # Final dataset (3,987 rows)
-│   └── raw/                                    # Original messy data
-│       ├── vendors_raw.csv                     # Dataset
-│       └── wedding_bookings_raw.csv            # Dataset
-├── Docs/
-│   ├── dashboard_mockup.html                   # Dashboard layout plan
-│   ├── Data_Issues_Log.md                      # Every issue found and how it was fixed
-│   └── Measures_and_Formulas.md                # 20+ measures in DAX, Tableau and Looker
-├── Note_book/
-│   ├── cleaning.Vendor_data.ipynb              # Vendors cleaning notebook
-│   └── Cleaning_Wedding.ipynb                  # Bookings cleaning notebook
-├── Screenshots/
-│   ├── looker_dashboard.JPG                    # Dashboard screenshot
-│   ├── powerbi_dashboard.JPG                   # Dashboard screenshot
-│   └── tableau_dashboard.JPG                   # Dashboard screenshot
-└── README.md                                   # Project documentation (this file)
+├── 2025-26/                                        # Season 2025-26 (one folder per season)
+│   ├── Dashboard/
+│   │   ├── Wedding Season Bookings Dashboard.pbix  # Power BI report
+│   │   └── Wedding Season Bookings Dashboard.twb   # Tableau workbook
+│   ├── data/
+│   │   ├── clean/                                  # Cleaned data (used by dashboards)
+│   │   │   ├── vendors_clean.csv                   # Dataset
+│   │   │   └── wedding_bookings_cleaned.csv        # Final dataset (3,987 rows)
+│   │   └── raw/                                    # Original messy data
+│   │       ├── vendors_raw.csv                     # Dataset
+│   │       └── wedding_bookings_raw.csv            # Dataset
+│   ├── Docs/
+│   │   ├── Data_Issues_Log.md                      # Every issue found and how it was fixed
+│   │   └── Measures_and_Formulas.md                # 20+ measures in DAX, Tableau and Looker
+│   ├── Note_book/
+│   │   ├── cleaning.Vendor_data.ipynb              # Vendors cleaning notebook
+│   │   └── Cleaning_Wedding.ipynb                  # Bookings cleaning notebook
+│   └── Screenshots/
+│       ├── looker_dashboard.JPG                    # Dashboard screenshot
+│       ├── powerbi_dashboard.JPG                   # Dashboard screenshot
+│       └── tableau_dashboard.JPG                   # Dashboard screenshot
+├── LICENSE                                         # MIT License
+└── README.md                                       # Project documentation (this file)
 ```
+
+### Season-wise Folder Structure
+Each wedding season has its **own folder** (`2025-26/`). Next season, a new `2026-27/` folder will be added with the same structure (data, notebooks, dashboards, screenshots). The same cleaning notebooks and dashboards can then be reused to compare seasons **year over year**: revenue growth, demand shifts across muhurat dates, city trends and cancellation rates.
 
 ---
 
@@ -371,11 +375,11 @@ wedding-season-bookings-analysis/
    ```bash
    git clone https://github.com/Ajitjha3095/wedding-season-bookings-analysis.git
    ```
-3. **Power BI:** open `Dashboard/Wedding Season Bookings Dashboard.pbix` in Power BI Desktop. If prompted, point the data source to `data/clean/wedding_bookings_cleaned.csv` (Transform Data → Data source settings) and click Refresh.
-4. **Tableau:** open `Dashboard/Wedding Season Bookings Dashboard.twb` in Tableau Desktop or Tableau Public. If asked, use *Edit Connection* to locate `data/clean/wedding_bookings_cleaned.csv`.
-5. **Get the data:** download the clean file from [Kaggle](https://www.kaggle.com/datasets/ajitjha01/wedding-season-bookings) or use `data/clean/`.
-6. **Practise cleaning:** start from `data/raw/wedding_bookings_raw.csv`, try to clean it yourself, then compare with `data/clean/` and `Docs/Data_Issues_Log.md`.
-7. **Python:** open the notebooks in `Note_book/` with Jupyter (`pip install pandas`).
+3. **Power BI:** open `2025-26/Dashboard/Wedding Season Bookings Dashboard.pbix` in Power BI Desktop. If prompted, point the data source to `2025-26/data/clean/wedding_bookings_cleaned.csv` (Transform Data → Data source settings) and click Refresh.
+4. **Tableau:** open `2025-26/Dashboard/Wedding Season Bookings Dashboard.twb` in Tableau Desktop or Tableau Public. If asked, use *Edit Connection* to locate `2025-26/data/clean/wedding_bookings_cleaned.csv`.
+5. **Get the data:** download the clean file from [Kaggle](https://www.kaggle.com/datasets/ajitjha01/wedding-season-bookings) or use `2025-26/data/clean/`.
+6. **Practise cleaning:** start from `2025-26/data/raw/wedding_bookings_raw.csv`, try to clean it yourself, then compare with `2025-26/data/clean/` and `2025-26/Docs/Data_Issues_Log.md`.
+7. **Python:** open the notebooks in `2025-26/Note_book/` with Jupyter (`pip install pandas`).
 
 ---
 
@@ -391,7 +395,7 @@ wedding-season-bookings-analysis/
 ## 15. Future Enhancements
 
 - [ ] Add a **vendor performance** page (verified vs unverified vendors, top vendors by revenue)
-- [ ] Compare with the **2026-27 season** to measure year-over-year growth
+- [ ] Add the **2026-27 season** in a new `2026-27/` folder and build a year-over-year comparison
 - [ ] **Forecast** demand for upcoming muhurat dates
 - [ ] Rebuild the cleaning pipeline in **SQL** as a second approach
 - [ ] Add the **raw (messy) version** to the Kaggle dataset for cleaning practice
@@ -414,12 +418,13 @@ Analytics Professional | Business Intelligence & Data Analytics
 | Kaggle | [kaggle.com/ajitjha01](https://www.kaggle.com/ajitjha01) |
 
 If you find this project useful, feel free to explore the dashboards and insights, and consider giving the repository a star.
+
 ---
 
 ## License
 
-This project is licensed under the **MIT License**.
-See the [LICENSE](LICENSE) file for details.
+This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
+
 ---
 
 <sub>Dataset: <a href="https://www.kaggle.com/datasets/ajitjha01/wedding-season-bookings">Wedding Season Bookings (Kaggle)</a>, CC0: Public Domain. Simulated dataset created for learning and portfolio purposes. Data cleaning was AI-assisted; dashboards, analysis and documentation by Ajit Jha.</sub>
